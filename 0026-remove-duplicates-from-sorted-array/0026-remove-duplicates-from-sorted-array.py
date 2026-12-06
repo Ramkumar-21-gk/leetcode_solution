@@ -1,17 +1,33 @@
 class Solution(object):
     def removeDuplicates(self, nums):
-        k,off=1,1
         cm=0
-
-        while off<len(nums):
-            if nums[cm]==nums[off]:
-                off+=1
+        unique=1
+        officer=1
+        while officer<len(nums):
+            if nums[cm]==nums[officer]:
+                officer=officer+1
                 continue
             cm+=1
-            nums[cm]=nums[off]
-            off+=1
-            k+=1
-        return k
+            nums[cm]=nums[officer]
+            unique+=1
+        return unique
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
         # unique=1
         # officer=1
