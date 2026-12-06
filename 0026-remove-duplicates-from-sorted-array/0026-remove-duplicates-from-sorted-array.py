@@ -10,6 +10,7 @@ class Solution(object):
             cm+=1
             nums[cm]=nums[officer]
             unique+=1
+            officer+=1
         return unique
 
 
