@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
@@ -435,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0835-image-overlap](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/3882-minimum-xor-path-in-a-grid) |
