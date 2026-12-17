@@ -1,19 +1,28 @@
 class Solution(object):
-    def isHappy(self, n):
-        def sums(n):
-            sum=0
-            while n>0:
-                d=n%10
-                n=n//10
-                sum=sum+d**2
-            return sum
-        slow=n
-        fast=n
-        while fast!=1:
-            slow=sums(slow)
-            fast=sums(fast)
-            fast=sums(fast)
 
-            if (slow==fast and slow!=1):
+    def sqrSum(self, num):
+        total = 0
+
+        while num > 0:
+            digit = num % 10
+            num = num // 10
+            total += digit * digit
+
+        return total
+
+    def isHappy(self, n):
+
+        slow = n
+        fast = n
+
+        while True:
+
+            slow = self.sqrSum(slow)
+
+            fast = self.sqrSum(self.sqrSum(fast))
+
+            if fast == 1:
+                return True
+
+            if slow == fast:
                 return False
-        return True
