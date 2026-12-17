@@ -490,4 +490,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Ramkumar-21-gk/leetcode_solution/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
